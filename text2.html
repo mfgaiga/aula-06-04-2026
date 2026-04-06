@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tags de Texto 02</title>
+    <style>
+        /* estilo geral */
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff ; /*cor de fundo suave*/
+            color: #004f4f;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            align-items: center;
+            text-align: center;
+            justify-content: center;
+        }
+
+        /*estilo para o h1  */
+        h1{
+            color: #00CED1; /*Ciano médio*/
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        /* quebra de linha e quebra */
+        p{
+            margin: 10px 0;
+        }
+        hr{
+            border: 1px solid #00CED1;
+            margin: 20px 0;
+        }
+        /* estilo para a marcaçao semantica */
+        strong{
+            font-weight:  bold;
+            color: #008bbb;
+        }
+        em{
+            font-style: italic;
+            color: #008bbb;
+        }
+        blockquote{
+            background-color:#e0ffff;
+            border-left: 5px solid #00CED1;
+            margin: 20px;
+            padding: 10px 20px;
+            font-style: italic;
+
+        }
+        q{
+            color:#00CED1;
+            font-style: italic;
+            
+        }
+        /* outras tags */
+        abbr{
+            background-color:#e0ffff;
+            padding: 2px 5px; 
+            border-radius: 3px;
+        }
+
+        cite{
+            font-style: normal;
+            color: #20b2aa ;
+        }
+
+        dfn{
+            font-style: italic;
+            color: #008b88
+        }
+
+        addres{
+            font-style: normal;
+            font-size: 1rem;
+            color: #007A99;
+            background-color: #E0ffff;
+        }
+        /* para o texto cortado  e inserido */
+        del{
+            color: #D2691E;
+            text-decoration: underline;
+        }
+
+        ins{
+            color: #32cd32;
+            text-decoration: underline;
+        }
+        s{
+            color:#D2691E;
+            text-decoration: line-through;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Texto (Parte 2)</h1>
+    <!-- quebra de linha e quebra tematica -->
+     <p>isso está <br> em um <br> nova linha.</p>
+     <p>Tema interessnte 1</p>
+     <hr>
+     <p>Tema interessante 2</p>
+
+     <!-- Marcação semanticas -->
+      <p><strong>Cuidado!</strong>Alta Voltagem! <em> somente pessoal altorizado.</em></p>
+      <blockquote cite="https://en.wikipedia.org/wiki/Wikipedia"><p> Citaçoes longas...</p></blockquote>
+      <p>Fulano dissse que <p>Lorem ipsum dolor sit amet consectetur. </p> </p>
+      <!--outra tags  -->
+      <p>
+        <abbr tittle="Professor">Prof</abbr> Fulano em seu livro <cite> Livro bem legal</cite>definiu mais precisamente...    
+      </p>
+
+      <p><dfn>Buraco Negro</dfn> é região do espaço que...</p>
+      <address>
+        <p> Rua ABC, n<sup>o</sup>123...</p>
+      </address>
+
+      <p>O Oscar vai para <del>la la land</del> <ins>Moonlight</ins></p>
+      <p>Computador de <s>R$2.249,90</s> por 1.799,99</p>
+        
+</body>
+</html>
